@@ -1,0 +1,7 @@
+logs/
+backups/
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
